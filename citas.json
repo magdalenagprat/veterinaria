@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "Bruno",
+    "edad": "3 años",
+    "tipo": "perro",
+    "color": "café",
+    "enfermedad": "fiebre"
+  },
+  {
+    "nombre": "Lucas",
+    "edad": "10 años",
+    "tipo": "gato",
+    "color": "amarillo",
+    "enfermedad": "vómitos"
+  }
+]
